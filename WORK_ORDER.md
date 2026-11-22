@@ -28,10 +28,10 @@ Completion evidence: [CHECKPOINT.md](CHECKPOINT.md) identifies the base revision
 
 Use `ROADMAP.md` and `PUBLISHING.md` for the next deliberate implementation slice. Specify and verify the encryption/access model before describing working drafts as private. Preserve the existing policy that a participant may release content they can access without an additional approval requirement; do not silently replace that policy while interpreting “approved revision.”
 
-The eventual demonstration is collaborate → release an exact attributed revision → discuss → keep working → release an update. Earlier publications and discussion context must remain addressable. Connect a real published collaboration to the Fame ledger only when it exists; no automatic Wiredove export or interoperability is implied by this plan.
+The eventual demonstration is collaborate → release an exact attributed revision → discuss → keep working → release an update. Earlier publications and discussion context must remain addressable.
 
 No rich editor, extension platform, broad federation, or research instrumentation is required for the checkpoint.
 
 ## Coordination
 
-`../wiredove/SHARED_UI_WORK_ORDER.md` and `../evbogue.com/AGENTS.md` own the first audience experience. `../anproto-fame/WORK_ORDER.md` owns later observation of collaboration outcomes. Sibling paths are local workspace references.
+`../wiredove/SHARED_UI_WORK_ORDER.md` and `../evbogue.com/AGENTS.md` own the first audience experience. Sibling paths are local workspace references.

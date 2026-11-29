@@ -1,5 +1,7 @@
 # Wave workflow
 
+> **Status:** Wave is a preserved prototype. There are no current plans or scheduled work; future-oriented material below is historical exploration.
+
 This document specifies the intended ANProto Wave experience from discovery and collaboration through publication, catch-up, and personal archiving. It combines the current collaboration foundation with the publishing workflow and selected ideas from the original Google Wave. It is a product specification, not a claim that every action below is implemented.
 
 The usual path for a collaborator is:
@@ -326,7 +328,7 @@ Synchronization across independent infrastructure remains planned. Replacing a r
 
 ## 18. Implementation sequence and acceptance scenarios
 
-The immediate scope is the preservation checkpoint in [WORK_ORDER.md](WORK_ORDER.md), recorded in [CHECKPOINT.md](CHECKPOINT.md). Stages B–E remain future work after the interactive timeline milestone. Stage B is an integration target delivered through the smaller gates in [ROADMAP.md](ROADMAP.md), not one implementation ticket.
+The preservation checkpoint is complete and recorded in [CHECKPOINT.md](CHECKPOINT.md). Stages B–E remain future work after the interactive timeline milestone. Stage B is an integration target delivered through the smaller gates in [ROADMAP.md](ROADMAP.md), not one implementation ticket.
 
 Deliver complete behaviors in stages. Each stage must identify its actual access guarantees separately from its visible interface.
 

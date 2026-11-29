@@ -1,10 +1,12 @@
 # Roadmap
 
+> **Status:** Wave is a preserved prototype. There are no current plans or scheduled work; future-oriented material below is historical exploration.
+
 Build a plain-HTML browser prototype where partners collaborate on encrypted messages, publish attributed revisions to wider audiences, and keep writing while the audience discusses the work. Preserve local ownership, offline collaboration, and portable signed history through each step.
 
 ## Current priority — 30 October 2026
 
-The immediate ticket is the resumable public-v2 checkpoint in [WORK_ORDER.md](WORK_ORDER.md). [CHECKPOINT.md](CHECKPOINT.md) records the revision, local run instructions, checks, and unresolved work. Wave remains secondary to the Wiredove/evbogue.com interactive timeline milestone. The numbered sections below describe future work, not completed features or one implementation ticket.
+The public-v2 checkpoint is complete. [CHECKPOINT.md](CHECKPOINT.md) records the revision, local run instructions, checks, and unresolved work. Wave remains secondary to the Wiredove/evbogue.com interactive timeline milestone. The numbered sections below describe future work, not completed features or one implementation ticket.
 
 When Wave resumes, split delivery into these bounded slices:
 

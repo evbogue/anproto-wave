@@ -297,7 +297,7 @@ The first two can look visually nested without being version-control branches. T
 
 ## 14. A worked scenario for our successor
 
-The following is a proposed design exercise, not a claim about a historical Google demo. It is broader than the current implementation scope: the [implementation work order](IMPLEMENTATION_WORK_ORDER.md) defers agents, restoration, restricted areas, and publication.
+The following is a proposed design exercise, not a claim about a historical Google demo. It is broader than the current implementation scope: the implemented collaboration foundation does not include agents, restricted areas, or publication.
 
 Ev creates a Wave to prepare a workshop. Its first object is a brief. Two collaborators join, and a research agent receives permission to read the brief and add proposals.
 
@@ -326,7 +326,7 @@ Before implementation, we should write examples and expected outcomes for:
 9. **History:** What must remain available for meaningful inspection and restoration?
 10. **Portability:** What must another client receive to continue the work?
 
-A later platform test could involve two people and one agent working on one document, including an anchored reply, a stale agent result, a concurrent edit, and reconnect recovery. The current [implementation work order](IMPLEMENTATION_WORK_ORDER.md) instead requires two independent human clients, live editing, anchored replies, and recovery; it explicitly defers agents. That work order governs the first implementation, not this earlier exploratory scenario.
+A later platform test could involve two people and one agent working on one document, including an anchored reply, a stale agent result, a concurrent edit, and reconnect recovery. The collaboration prototype focuses on two independent human clients, live editing, anchored replies, and recovery; agents remain future work.
 
 ## 16. Findings and limits
 

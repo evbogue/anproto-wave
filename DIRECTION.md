@@ -1,8 +1,10 @@
 # Direction
 
+> **Status:** Wave is a preserved prototype. There are no current plans or scheduled work; future-oriented material below is historical exploration.
+
 ANProto Wave lets partners write messages together, publish credited revisions to wider audiences, and continue developing those messages as living documents. We are building a browser prototype that makes the movement from private collaboration to public conversation visible and understandable.
 
-Current status: public, unencrypted v2 collaboration with fixed editors and personal Archive/Restore. The encrypted publishing experience below is planned. See [CHECKPOINT.md](CHECKPOINT.md) for current evidence and [WORK_ORDER.md](WORK_ORDER.md) for immediate scope.
+Current status: public, unencrypted v2 collaboration with fixed editors and personal Archive/Restore. The encrypted publishing experience below is planned. See [CHECKPOINT.md](CHECKPOINT.md) for current evidence and [ROADMAP.md](ROADMAP.md) for future scope.
 
 ## The intended experience
 

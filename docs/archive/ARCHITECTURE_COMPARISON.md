@@ -8,8 +8,6 @@ Decision (2 October 2026): investigate and build an ANProto-specific CRDT for th
 
 The comparison below records the earlier evaluation of two implementation work orders for a shared, access-restricted Wave-like messaging system. Both retain ANProto's required portable authorship and integrity guarantees and reuse the same product scope, UI, relay, and acceptance scenario:
 
-- [Work order A: Automerge-backed prototype](IMPLEMENTATION_WORK_ORDER.md)
-- [Current work order: ANProto-specific CRDT](CUSTOM_MERGE_WORK_ORDER.md)
 
 These scores record the earlier tradeoff analysis; they do not override the decision above. Update (12 October 2026): the narrow custom CRDT prototype is implemented; see [VERIFICATION.md](../../VERIFICATION.md). Automerge remains unimplemented. **A score of 5 is strongest**; for cost and risk criteria, 5 means lower cost/risk.
 
@@ -40,6 +38,5 @@ The matrix does not say Automerge provides access control or confidentiality. Bo
 
 ## Sensitivity and decision gate
 
-The selected CRDT design must pass the reducer permutation, replay, signed export, and anchor deletion fixtures before full UI work. Investigate the exact event vocabulary, ordering rules, and performance bounds as specified in the [current work order](CUSTOM_MERGE_WORK_ORDER.md). The scores above remain useful for understanding the risk being accepted, not for reopening the dependency choice by default.
 
 Keep the Automerge work order as a documented alternative and source for shared product requirements, not a second production merge path.

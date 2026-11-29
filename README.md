@@ -1,10 +1,12 @@
 # ANProto Wave
 
+> **Status:** Wave is a preserved prototype. There are no current plans or scheduled work; future-oriented material below is historical exploration.
+
 ANProto Wave is a browser workspace for shared writing, passage replies, and portable signed history. The current v2 prototype supports live collaboration, offline edits, reconnect, public export/import, and personal Archive/Restore. **All current conversation records are public and unencrypted, and editors are fixed when a Wave is created.**
 
-The product direction is to publish exact attributed revisions while collaborators keep developing a working draft. Encrypted drafts, announcements, publication records, and audience discussion are planned; they are not available in the current demo.
+Earlier designs explored publishing exact attributed revisions. Encrypted drafts, announcements, publication records, and audience discussion are not available in the current demo.
 
-The immediate priority is to preserve a resumable collaboration checkpoint while the Wiredove/evbogue.com reading-and-reply experiment proceeds. Start with the [work order](WORK_ORDER.md), [current checkpoint](CHECKPOINT.md), and [roadmap](ROADMAP.md).
+The collaboration checkpoint preserves the prototype for reference. Start with the [current checkpoint](CHECKPOINT.md) and [roadmap](ROADMAP.md).
 
 ## Current demo
 
@@ -13,7 +15,7 @@ The immediate priority is to preserve a resumable collaboration checkpoint while
 3. Work offline and reconnect to exchange retained edits.
 4. Collapse the Wave into your personal Archive, then explicitly restore it. Other participants keep their own views.
 
-## Planned publishing workflow
+## Previously proposed publishing workflow
 
 Collaborate → optionally announce → publish an exact attributed revision → discuss → keep writing → publish an update. Earlier publications and their discussion context remain addressable. The intended policy lets a person release content they can access without another author's approval.
 

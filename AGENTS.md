@@ -1,6 +1,6 @@
 # Working on anproto-wave
 
-Read `WORK_ORDER.md` and the current README before changing this project. Preserve original signed records and distinguish implemented behavior from planned work.
+Read `ROADMAP.md` and the current README before changing this project. Preserve original signed records and distinguish implemented behavior from planned work.
 
 ## Git synchronization — standing instruction
 

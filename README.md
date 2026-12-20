@@ -8,6 +8,16 @@ Earlier designs explored publishing exact attributed revisions. Encrypted drafts
 
 The collaboration checkpoint preserves the prototype for reference. Start with the [current checkpoint](CHECKPOINT.md) and [roadmap](ROADMAP.md).
 
+## Source on ANProto Git
+
+Clone the signed source history with Git.
+
+```sh
+git clone https://anproto.com/git/wbvX4B5-LSYRUPcCS7FfBmRcSOgwjO8J5sepSxkPw6g.git anproto-wave
+```
+
+[Browse the repository on anproto.com](https://anproto.com/#git/wbvX4B5-LSYRUPcCS7FfBmRcSOgwjO8J5sepSxkPw6g).
+
 ## Current demo
 
 1. Create a Wave with a fixed set of editor public keys.
